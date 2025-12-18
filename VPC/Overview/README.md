@@ -2,7 +2,7 @@
 
 ![alt text](image.png)
 
-Here is a cleaned-up, reader‑friendly version of your lecture, formatted for Markdown and structured so it is easy and engaging to read.
+
 
 ***
 
